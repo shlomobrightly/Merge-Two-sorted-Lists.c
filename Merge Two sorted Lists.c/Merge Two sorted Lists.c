@@ -11,6 +11,7 @@ Return the head of the merged linked list.
  *     struct ListNode *next;
  * };
  */
+
 struct ListNode* mergeTwoLists(struct ListNode* list1, struct ListNode* list2) {
     struct ListNode* p1 = list1;
     struct ListNode* p2 = list2;
